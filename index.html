@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机器学习项目规范化软件工程平台</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">ML规范工程平台</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#opensource">开源版本</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#enterprise">企业版本</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">核心功能</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">联系我们</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4">机器学习项目规范化软件工程平台</h1>
+            <p class="lead">基于Specs的机器学习项目软件工程解决方案</p>
+            <div class="mt-5">
+                <a href="#opensource" class="btn btn-primary btn-lg me-3">了解开源版本</a>
+                <a href="#enterprise" class="btn btn-secondary btn-lg">企业版申请</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Overview -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">核心功能</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-project-diagram fa-4x text-primary mb-3"></i>
+                            <h3 class="card-title">规范驱动开发</h3>
+                            <p class="card-text">基于Specs的机器学习项目规范化开发流程</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-code-branch fa-4x text-primary mb-3"></i>
+                            <h3 class="card-title">双模式支持</h3>
+                            <p class="card-text">同时支持敏捷和瀑布两种开发模式</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-robot fa-4x text-primary mb-3"></i>
+                            <h3 class="card-title">AI智能体协作</h3>
+                            <p class="card-text">多智能体协作完成需求分析、代码生成、数据集开发、环境调试、部署验证</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Source Section -->
+    <section id="opensource" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">开源版本 - Context Engineering for ML</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3>项目简介</h3>
+                    <p>基于Claude Code的大模型软件工程插件，支持敏捷（瀑布）开发模式，依赖免费的JIRA做项目管理。该项目实现了规范驱动的自主智能体编程，将"可执行规范（Spec）"作为事实，由多角色自主智能体依照规范进行规划、实现、验证与部署。</p>
+                    <h3 class="mt-4">核心特性</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 支持敏捷与瀑布双模型开发</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 基于JIRA的项目管理集成</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 多智能体协作开发流程</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 分钟级软件交付能力</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 完整的插件生态系统</li>
+                    </ul>
+                    <div class="mt-4">
+                        <a href="https://github.com/ouyangshixiong/context-engineering-zh" class="btn btn-outline-primary" target="_blank">
+                            <i class="fab fa-github"></i> 访问GitHub仓库
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="card-title">架构图</h3>
+                            <img src="https://via.placeholder.com/600x400" alt="项目架构图" class="img-fluid rounded">
+                            <p class="text-muted mt-2">基于JIRA Scrum Sprint的标准化、可视化软件开发工程管理</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plugin System Introduction -->
+            <div class="mt-5">
+                <h3>插件系统</h3>
+                <p class="mb-4">框架基于Claude Code Plugin能力，实现了完整的敏捷和瀑布双模式支持，通过插件化多智能体协作系统提供分钟级软件交付能力。</p>
+                
+                <div class="row">
+                    <!-- Agile Marketplace Card -->
+                    <div class="col-lg-6 mb-4">
+                        <div class="card h-100 shadow-lg">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-primary text-white rounded-circle p-3 mr-4">
+                                        <i class="fas fa-rocket fa-2x"></i>
+                                    </div>
+                                    <h4 class="card-title mb-0">agile-marketplace</h4>
+                                </div>
+                                <p class="card-text">支持基于JIRA team-managed scrum sprint模式的敏捷软件开发流程，包含两个核心插件：</p>
+                                <ul class="list-group list-group-flush mb-3">
+                                    <li class="list-group-item">
+                                        <strong><i class="fas fa-check-circle text-success"></i> 需求管理插件</strong>
+                                        <p class="mb-0 mt-1">结构化需求文档生成，业务价值提炼与优先级管理</p>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong><i class="fas fa-check-circle text-success"></i> 迭代插件</strong>
+                                        <p class="mb-0 mt-1">基于Agile理论的即时交付工作流，支持5-8分钟端到端交付</p>
+                                    </li>
+                                </ul>
+                                <div class="badge bg-primary">敏捷模式</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Waterfall Marketplace Card -->
+                    <div class="col-lg-6 mb-4">
+                        <div class="card h-100 shadow-lg">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-secondary text-white rounded-circle p-3 mr-4">
+                                        <i class="fas fa-project-diagram fa-2x"></i>
+                                    </div>
+                                    <h4 class="card-title mb-0">waterfall-marketplace</h4>
+                                </div>
+                                <p class="card-text">提供基于瀑布模型的项目管理能力，包含两个核心插件：</p>
+                                <ul class="list-group list-group-flush mb-3">
+                                    <li class="list-group-item">
+                                        <strong><i class="fas fa-check-circle text-success"></i> 需求管理插件</strong>
+                                        <p class="mb-0 mt-1">需求分析与文档生成，长期规划Epic创建</p>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong><i class="fas fa-check-circle text-success"></i> 项目管理插件</strong>
+                                        <p class="mb-0 mt-1">Epic/Story/Subtask结构管理，开发任务创建与跟踪</p>
+                                    </li>
+                                </ul>
+                                <div class="badge bg-secondary">瀑布模式</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Tutorials -->
+            <div class="mt-5">
+                <h3>视频教程</h3>
+                <p>以下是我们的视频教程，帮助您快速上手使用本项目：</p>
+                <div class="row">
+                    <!-- Video 1 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">案例一：机器翻译</h5>
+                                <p class="card-text">规范驱动的自主编程智能体在机器翻译项目中的应用</p>
+                                <a href="https://www.bilibili.com/video/BV1q2hGztE6W/?share_source=copy_web&vd_source=2b795d30f73f247a28f83b4da22b4656" class="btn btn-primary" target="_blank">
+                                    <i class="fas fa-play"></i> 观看视频
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 2 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">案例二：人脸识别</h5>
+                                <p class="card-text">规范驱动的自主编程智能体在人脸识别项目中的应用</p>
+                                <a href="https://www.bilibili.com/video/BV1ZStjzcErn/?share_source=copy_web&vd_source=2b795d30f73f247a28f83b4da22b4656" class="btn btn-primary" target="_blank">
+                                    <i class="fas fa-play"></i> 观看视频
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 3 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">案例三：粤语翻译普通话</h5>
+                                <p class="card-text">规范驱动的自主编程智能体在粤语翻译项目中的应用</p>
+                                <a href="https://www.bilibili.com/video/BV1tdtJz9ENj/?share_source=copy_web&vd_source=2b795d30f73f247a28f83b4da22b4656" class="btn btn-primary" target="_blank">
+                                    <i class="fas fa-play"></i> 观看视频
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 4 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">视频教程四</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 5 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">视频教程五</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 6 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">视频教程六</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 7 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">视频教程七</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video 8 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">视频教程八</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprise Section -->
+    <section id="enterprise" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">企业版本 - PM Database</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3>产品简介</h3>
+                    <p>基于大语言模型的项目管理内存数据库，不需要依赖开源的JIRA，可实现私有化的敏捷管理，包括AI工作量估算、AI工作优先级评估，可以解决AI Coder管理新问题。</p>
+                    <h3 class="mt-4">核心优势</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 私有化部署，数据安全可控</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> AI智能工作量估算</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 智能工作优先级评估</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 无需依赖外部JIRA系统</li>
+                        <li class="list-group-item"><i class="fas fa-check text-success"></i> 专为AI Coder设计的管理功能</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">加入知识星球</h3>
+                            <p class="card-text">扫码加入我们的知识星球，获取企业版使用权和专属服务</p>
+                            <div class="qr-placeholder">
+                                <img src="https://via.placeholder.com/300x300" alt="知识星球二维码" class="img-fluid rounded">
+                            </div>
+                            <p class="mt-3 text-muted">扫码加入知识星球</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enterprise Video Tutorials -->
+            <div class="mt-5">
+                <h3>企业版视频教程</h3>
+                <p>企业版专属视频教程，帮助您快速部署和使用：</p>
+                <div class="row">
+                    <!-- Enterprise Video 1 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">企业版部署指南</h5>
+                                <p class="card-text">企业版私有化部署详细步骤</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 2 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">AI工作量估算功能</h5>
+                                <p class="card-text">如何使用AI进行工作量估算</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 3 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">AI优先级评估</h5>
+                                <p class="card-text">智能工作优先级评估功能详解</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 4 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">企业版视频教程四</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 5 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">企业版视频教程五</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 6 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">企业版视频教程六</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 7 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">企业版视频教程七</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Enterprise Video 8 - Placeholder -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">企业版视频教程八</h5>
+                                <p class="card-text">即将上线，敬请期待</p>
+                                <button class="btn btn-primary" disabled>
+                                    <i class="fas fa-play"></i> 观看视频
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">联系我们</h2>
+            <div class="row">
+                <div class="col-md-6 mx-auto">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="card-title text-center">联系方式</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">姓名</label>
+                                    <input type="text" class="form-control" id="name" placeholder="请输入您的姓名">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">邮箱</label>
+                                    <input type="email" class="form-control" id="email" placeholder="请输入您的邮箱">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">留言</label>
+                                    <textarea class="form-control" id="message" rows="5" placeholder="请输入您的留言"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">提交留言</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2025 机器学习项目规范化软件工程平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
